@@ -1,6 +1,6 @@
 {
-  "start": "2026-11-15",
-  "weekdays": [3, 5, 7],
+  "start": "2026-12-15",
+  "weekdays": [2, 4, 6],
   "time": "12:00",
   "first_unit": 25,
   "units_per_post": 2,
