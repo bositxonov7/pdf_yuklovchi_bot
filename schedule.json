@@ -1,9 +1,9 @@
 {
   "start": "2026-12-15",
-  "weekdays": [3, 5, 7],
+  "weekdays": [2],
   "time": "12:00",
   "first_unit": 25,
   "units_per_post": 2,
-  "last_unit": 100,
+  "last_unit": 26,
   "caption": "📚 Unit {a}-{b}: so'zlar va tarjimalari"
 }
